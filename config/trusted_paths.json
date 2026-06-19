@@ -1,0 +1,20 @@
+{
+  "windows": [
+    "C:\\\\Windows",
+    "C:\\\\Program Files",
+    "C:\\\\Program Files (x86)"
+  ],
+  "linux": [
+    "/bin",
+    "/sbin",
+    "/usr/bin",
+    "/usr/sbin",
+    "/opt"
+  ],
+  "macos": [
+    "/Applications",
+    "/System",
+    "/usr/bin",
+    "/usr/sbin"
+  ]
+}
